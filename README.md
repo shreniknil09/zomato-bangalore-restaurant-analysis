@@ -1,4 +1,8 @@
-﻿# Zomato Bangalore Restaurant Market Entry Analysis
+# Zomato Bangalore Restaurant Market Entry Analysis
+
+[![Live Streamlit App](https://img.shields.io/badge/Live%20Demo-Streamlit-E23744?style=for-the-badge&logo=streamlit&logoColor=white)](https://zomato-bangalore-restaurant-analysis-mtj9yfm9pubf2bfmaqb5as.streamlit.app/)
+
+**Live Interactive App:** [Open Zomato Bangalore Market Entry Explorer](https://zomato-bangalore-restaurant-analysis-mtj9yfm9pubf2bfmaqb5as.streamlit.app/)
 
 An end-to-end Data Analytics project answering **where to open, what cuisine to serve, what price band to target, and whether online ordering matters** for a first-time restaurant owner entering Bangalore with a fixed budget.
 
@@ -116,6 +120,9 @@ Before committing lease capital, validate these gaps outside this dataset:
 │   └── clean.py              # Reproducible cleaning & feature pipeline
 ├── tests/
 │   └── test_data_quality.py  # 8 automated unittest data-quality checks
+├── .streamlit/
+│   └── config.toml           # Custom Zomato Red Streamlit theme
+├── app.py                    # Interactive 3-tab Streamlit web app
 ├── requirements.txt
 └── README.md
 ```
