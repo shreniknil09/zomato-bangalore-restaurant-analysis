@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# Zomato Bangalore Restaurant Market Entry Analysis
 
 An end-to-end Data Analytics project answering where to open, what cuisine to serve, what price band to target, and whether online ordering matters for a first-time restaurant owner entering Bangalore with a fixed budget.
@@ -54,3 +55,6 @@ pip install -r requirements.txt
 python src/clean.py
 python -m unittest discover -s tests -v
 ```
+=======
+# zomato-bangalore-restaurant-analysis
+>>>>>>> origin/main
